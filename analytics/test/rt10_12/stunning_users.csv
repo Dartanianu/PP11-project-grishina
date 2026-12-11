@@ -1,0 +1,5 @@
+"traffic_source","cohort_size","returns_count","retention_percent"
+"organic",45,0,0.00
+"email",45,40,88.89
+"direct",45,19,42.22
+"social",45,29,64.44
