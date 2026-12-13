@@ -1,0 +1,1 @@
+SELECT SUM(total_sum_precent) FROM order_and_total_count
