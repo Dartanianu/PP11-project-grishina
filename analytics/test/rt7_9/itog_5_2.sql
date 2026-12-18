@@ -19,7 +19,11 @@ completed_order_q1_first_session AS (
 	FROM orders_filtered o
 	LEFT JOIN first_session_user s ON o.user_id = s.user_id
 	GROUP BY o.user_id, s.first_session
-	ORDER BY o.user_id)
+	ORDER BY o.user_id),
+
+completed_order_q1_first_session_interval AS (
+	SELECT * FROM completed_order_q1_first_session
+	WHERE interval_minutes >= 0 AND interval_minutes <= 10080)
 
 SELECT 
     PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY c.interval_minutes) AS median_minutes,
