@@ -1,451 +1,451 @@
-﻿session_id,user_id,session_start,device_type,traffic_source
-1,1,2026-01-01 01:00:00,mobile,direct
-2,1,2026-01-09 01:13:00,mobile,direct
-3,2,2026-01-08 02:00:00,tablet,social
-4,2,2026-01-17 02:13:00,tablet,social
-5,2,2026-01-26 02:26:00,tablet,social
-6,3,2026-01-15 03:00:00,desktop,email
-7,3,2026-01-25 03:13:00,desktop,email
-8,3,2026-02-04 03:26:00,desktop,email
-9,3,2026-02-14 03:39:00,desktop,email
-10,4,2026-01-22 04:00:00,mobile,organic
-11,5,2026-01-29 05:00:00,tablet,direct
-12,5,2026-02-10 05:13:00,tablet,direct
-13,6,2026-01-05 06:00:00,desktop,social
-14,6,2026-01-18 06:13:00,desktop,social
-15,6,2026-01-31 06:26:00,desktop,social
-16,7,2026-01-12 07:00:00,mobile,email
-17,7,2026-01-26 07:13:00,mobile,email
-18,7,2026-02-09 07:26:00,mobile,email
-19,7,2026-02-23 07:39:00,mobile,email
-20,8,2026-01-19 08:00:00,tablet,organic
-21,9,2026-01-26 09:00:00,desktop,direct
-22,9,2026-02-02 09:13:00,desktop,direct
-23,10,2026-01-02 10:00:00,mobile,social
-24,10,2026-01-10 10:13:00,mobile,social
-25,10,2026-01-18 10:26:00,mobile,social
-26,11,2026-01-09 11:00:00,tablet,email
-27,11,2026-01-18 11:13:00,tablet,email
-28,11,2026-01-27 11:26:00,tablet,email
-29,11,2026-02-05 11:39:00,tablet,email
-30,12,2026-01-16 12:00:00,desktop,organic
-31,13,2026-01-23 13:00:00,mobile,direct
-32,13,2026-02-03 13:13:00,mobile,direct
-33,14,2026-01-30 14:00:00,tablet,social
-34,14,2026-02-11 14:13:00,tablet,social
-35,14,2026-02-23 14:26:00,tablet,social
-36,15,2026-01-06 15:00:00,desktop,email
-37,15,2026-01-19 15:13:00,desktop,email
-38,15,2026-02-01 15:26:00,desktop,email
-39,15,2026-02-14 15:39:00,desktop,email
-40,16,2026-01-13 16:00:00,mobile,organic
-41,17,2026-01-20 17:00:00,tablet,direct
-42,17,2026-02-04 17:13:00,tablet,direct
-43,18,2026-01-27 00:00:00,desktop,social
-44,18,2026-02-03 00:13:00,desktop,social
-45,18,2026-02-10 00:26:00,desktop,social
-46,19,2026-01-03 01:00:00,mobile,email
-47,19,2026-01-11 01:13:00,mobile,email
-48,19,2026-01-19 01:26:00,mobile,email
-49,19,2026-01-27 01:39:00,mobile,email
-50,20,2026-01-10 02:00:00,tablet,organic
-51,21,2026-01-17 03:00:00,desktop,direct
-52,21,2026-01-27 03:13:00,desktop,direct
-53,22,2026-01-24 04:00:00,mobile,social
-54,22,2026-02-04 04:13:00,mobile,social
-55,22,2026-02-15 04:26:00,mobile,social
-56,23,2026-01-31 05:00:00,tablet,email
-57,23,2026-02-12 05:13:00,tablet,email
-58,23,2026-02-24 05:26:00,tablet,email
-59,23,2026-03-08 05:39:00,tablet,email
-60,24,2026-01-07 06:00:00,desktop,organic
-61,25,2026-01-14 07:00:00,mobile,direct
-62,25,2026-01-28 07:13:00,mobile,direct
-63,26,2026-01-21 08:00:00,tablet,social
-64,26,2026-02-05 08:13:00,tablet,social
-65,26,2026-02-20 08:26:00,tablet,social
-66,27,2026-01-28 09:00:00,desktop,email
-67,27,2026-02-04 09:13:00,desktop,email
-68,27,2026-02-11 09:26:00,desktop,email
-69,27,2026-02-18 09:39:00,desktop,email
-70,28,2026-01-04 10:00:00,mobile,organic
-71,29,2026-01-11 11:00:00,tablet,direct
-72,29,2026-01-20 11:13:00,tablet,direct
-73,30,2026-01-18 12:00:00,desktop,social
-74,30,2026-01-28 12:13:00,desktop,social
-75,30,2026-02-07 12:26:00,desktop,social
-76,31,2026-01-25 13:00:00,mobile,email
-77,31,2026-02-05 13:13:00,mobile,email
-78,31,2026-02-16 13:26:00,mobile,email
-79,31,2026-02-27 13:39:00,mobile,email
-80,32,2026-01-01 14:00:00,tablet,organic
-81,33,2026-01-08 15:00:00,desktop,direct
-82,33,2026-01-21 15:13:00,desktop,direct
-83,34,2026-01-15 16:00:00,mobile,social
-84,34,2026-01-29 16:13:00,mobile,social
-85,34,2026-02-12 16:26:00,mobile,social
-86,35,2026-01-22 17:00:00,tablet,email
-87,35,2026-02-06 17:13:00,tablet,email
-88,35,2026-02-21 17:26:00,tablet,email
-89,35,2026-03-08 17:39:00,tablet,email
-90,36,2026-01-29 00:00:00,desktop,organic
-91,37,2026-01-05 01:00:00,mobile,direct
-92,37,2026-01-13 01:13:00,mobile,direct
-93,38,2026-01-12 02:00:00,tablet,social
-94,38,2026-01-21 02:13:00,tablet,social
-95,38,2026-01-30 02:26:00,tablet,social
-96,39,2026-01-19 03:00:00,desktop,email
-97,39,2026-01-29 03:13:00,desktop,email
-98,39,2026-02-08 03:26:00,desktop,email
-99,39,2026-02-18 03:39:00,desktop,email
-100,40,2026-01-26 04:00:00,mobile,organic
-101,41,2026-01-02 05:00:00,tablet,direct
-102,41,2026-01-14 05:13:00,tablet,direct
-103,42,2026-01-09 06:00:00,desktop,social
-104,42,2026-01-22 06:13:00,desktop,social
-105,42,2026-02-04 06:26:00,desktop,social
-106,43,2026-01-16 07:00:00,mobile,email
-107,43,2026-01-30 07:13:00,mobile,email
-108,43,2026-02-13 07:26:00,mobile,email
-109,43,2026-02-27 07:39:00,mobile,email
-110,44,2026-01-23 08:00:00,tablet,organic
-111,45,2026-01-30 09:00:00,desktop,direct
-112,45,2026-02-06 09:13:00,desktop,direct
-113,46,2026-01-06 10:00:00,mobile,social
-114,46,2026-01-14 10:13:00,mobile,social
-115,46,2026-01-22 10:26:00,mobile,social
-116,47,2026-01-13 11:00:00,tablet,email
-117,47,2026-01-22 11:13:00,tablet,email
-118,47,2026-01-31 11:26:00,tablet,email
-119,47,2026-02-09 11:39:00,tablet,email
-120,48,2026-01-20 12:00:00,desktop,organic
-121,49,2026-01-27 13:00:00,mobile,direct
-122,49,2026-02-07 13:13:00,mobile,direct
-123,50,2026-01-03 14:00:00,tablet,social
-124,50,2026-01-15 14:13:00,tablet,social
-125,50,2026-01-27 14:26:00,tablet,social
-126,51,2026-01-10 15:00:00,desktop,email
-127,51,2026-01-23 15:13:00,desktop,email
-128,51,2026-02-05 15:26:00,desktop,email
-129,51,2026-02-18 15:39:00,desktop,email
-130,52,2026-01-17 16:00:00,mobile,organic
-131,53,2026-01-24 17:00:00,tablet,direct
-132,53,2026-02-08 17:13:00,tablet,direct
-133,54,2026-01-31 00:00:00,desktop,social
-134,54,2026-02-07 00:13:00,desktop,social
-135,54,2026-02-14 00:26:00,desktop,social
-136,55,2026-01-07 01:00:00,mobile,email
-137,55,2026-01-15 01:13:00,mobile,email
-138,55,2026-01-23 01:26:00,mobile,email
-139,55,2026-01-31 01:39:00,mobile,email
-140,56,2026-01-14 02:00:00,tablet,organic
-141,57,2026-01-21 03:00:00,desktop,direct
-142,57,2026-01-31 03:13:00,desktop,direct
-143,58,2026-01-28 04:00:00,mobile,social
-144,58,2026-02-08 04:13:00,mobile,social
-145,58,2026-02-19 04:26:00,mobile,social
-146,59,2026-01-04 05:00:00,tablet,email
-147,59,2026-01-16 05:13:00,tablet,email
-148,59,2026-01-28 05:26:00,tablet,email
-149,59,2026-02-09 05:39:00,tablet,email
-150,60,2026-01-11 06:00:00,desktop,organic
-151,61,2026-01-18 07:00:00,mobile,direct
-152,61,2026-02-01 07:13:00,mobile,direct
-153,62,2026-01-25 08:00:00,tablet,social
-154,62,2026-02-09 08:13:00,tablet,social
-155,62,2026-02-24 08:26:00,tablet,social
-156,63,2026-01-01 09:00:00,desktop,email
-157,63,2026-01-08 09:13:00,desktop,email
-158,63,2026-01-15 09:26:00,desktop,email
-159,63,2026-01-22 09:39:00,desktop,email
-160,64,2026-01-08 10:00:00,mobile,organic
-161,65,2026-01-15 11:00:00,tablet,direct
-162,65,2026-01-24 11:13:00,tablet,direct
-163,66,2026-01-22 12:00:00,desktop,social
-164,66,2026-02-01 12:13:00,desktop,social
-165,66,2026-02-11 12:26:00,desktop,social
-166,67,2026-01-29 13:00:00,mobile,email
-167,67,2026-02-09 13:13:00,mobile,email
-168,67,2026-02-20 13:26:00,mobile,email
-169,67,2026-03-03 13:39:00,mobile,email
-170,68,2026-01-05 14:00:00,tablet,organic
-171,69,2026-01-12 15:00:00,desktop,direct
-172,69,2026-01-25 15:13:00,desktop,direct
-173,70,2026-01-19 16:00:00,mobile,social
-174,70,2026-02-02 16:13:00,mobile,social
-175,70,2026-02-16 16:26:00,mobile,social
-176,71,2026-01-26 17:00:00,tablet,email
-177,71,2026-02-10 17:13:00,tablet,email
-178,71,2026-02-25 17:26:00,tablet,email
-179,71,2026-03-12 17:39:00,tablet,email
-180,72,2026-01-02 00:00:00,desktop,organic
-181,73,2026-01-09 01:00:00,mobile,direct
-182,73,2026-01-17 01:13:00,mobile,direct
-183,74,2026-01-16 02:00:00,tablet,social
-184,74,2026-01-25 02:13:00,tablet,social
-185,74,2026-02-03 02:26:00,tablet,social
-186,75,2026-01-23 03:00:00,desktop,email
-187,75,2026-02-02 03:13:00,desktop,email
-188,75,2026-02-12 03:26:00,desktop,email
-189,75,2026-02-22 03:39:00,desktop,email
-190,76,2026-01-30 04:00:00,mobile,organic
-191,77,2026-01-06 05:00:00,tablet,direct
-192,77,2026-01-18 05:13:00,tablet,direct
-193,78,2026-01-13 06:00:00,desktop,social
-194,78,2026-01-26 06:13:00,desktop,social
-195,78,2026-02-08 06:26:00,desktop,social
-196,79,2026-01-20 07:00:00,mobile,email
-197,79,2026-02-03 07:13:00,mobile,email
-198,79,2026-02-17 07:26:00,mobile,email
-199,79,2026-03-03 07:39:00,mobile,email
-200,80,2026-01-27 08:00:00,tablet,organic
-201,81,2026-01-03 09:00:00,desktop,direct
-202,81,2026-01-10 09:13:00,desktop,direct
-203,82,2026-01-10 10:00:00,mobile,social
-204,82,2026-01-18 10:13:00,mobile,social
-205,82,2026-01-26 10:26:00,mobile,social
-206,83,2026-01-17 11:00:00,tablet,email
-207,83,2026-01-26 11:13:00,tablet,email
-208,83,2026-02-04 11:26:00,tablet,email
-209,83,2026-02-13 11:39:00,tablet,email
-210,84,2026-01-24 12:00:00,desktop,organic
-211,85,2026-01-31 13:00:00,mobile,direct
-212,85,2026-02-11 13:13:00,mobile,direct
-213,86,2026-01-07 14:00:00,tablet,social
-214,86,2026-01-19 14:13:00,tablet,social
-215,86,2026-01-31 14:26:00,tablet,social
-216,87,2026-01-14 15:00:00,desktop,email
-217,87,2026-01-27 15:13:00,desktop,email
-218,87,2026-02-09 15:26:00,desktop,email
-219,87,2026-02-22 15:39:00,desktop,email
-220,88,2026-01-21 16:00:00,mobile,organic
-221,89,2026-01-28 17:00:00,tablet,direct
-222,89,2026-02-12 17:13:00,tablet,direct
-223,90,2026-01-04 00:00:00,desktop,social
-224,90,2026-01-11 00:13:00,desktop,social
-225,90,2026-01-18 00:26:00,desktop,social
-226,91,2026-01-11 01:00:00,mobile,email
-227,91,2026-01-19 01:13:00,mobile,email
-228,91,2026-01-27 01:26:00,mobile,email
-229,91,2026-02-04 01:39:00,mobile,email
-230,92,2026-01-18 02:00:00,tablet,organic
-231,93,2026-01-25 03:00:00,desktop,direct
-232,93,2026-02-04 03:13:00,desktop,direct
-233,94,2026-01-01 04:00:00,mobile,social
-234,94,2026-01-12 04:13:00,mobile,social
-235,94,2026-01-23 04:26:00,mobile,social
-236,95,2026-01-08 05:00:00,tablet,email
-237,95,2026-01-20 05:13:00,tablet,email
-238,95,2026-02-01 05:26:00,tablet,email
-239,95,2026-02-13 05:39:00,tablet,email
-240,96,2026-01-15 06:00:00,desktop,organic
-241,97,2026-01-22 07:00:00,mobile,direct
-242,97,2026-02-05 07:13:00,mobile,direct
-243,98,2026-01-29 08:00:00,tablet,social
-244,98,2026-02-13 08:13:00,tablet,social
-245,98,2026-02-28 08:26:00,tablet,social
-246,99,2026-01-05 09:00:00,desktop,email
-247,99,2026-01-12 09:13:00,desktop,email
-248,99,2026-01-19 09:26:00,desktop,email
-249,99,2026-01-26 09:39:00,desktop,email
-250,100,2026-01-12 10:00:00,mobile,organic
-251,101,2026-01-19 11:00:00,tablet,direct
-252,101,2026-01-28 11:13:00,tablet,direct
-253,102,2026-01-26 12:00:00,desktop,social
-254,102,2026-02-05 12:13:00,desktop,social
-255,102,2026-02-15 12:26:00,desktop,social
-256,103,2026-01-02 13:00:00,mobile,email
-257,103,2026-01-13 13:13:00,mobile,email
-258,103,2026-01-24 13:26:00,mobile,email
-259,103,2026-02-04 13:39:00,mobile,email
-260,104,2026-01-09 14:00:00,tablet,organic
-261,105,2026-01-16 15:00:00,desktop,direct
-262,105,2026-01-29 15:13:00,desktop,direct
-263,106,2026-01-23 16:00:00,mobile,social
-264,106,2026-02-06 16:13:00,mobile,social
-265,106,2026-02-20 16:26:00,mobile,social
-266,107,2026-01-30 17:00:00,tablet,email
-267,107,2026-02-14 17:13:00,tablet,email
-268,107,2026-03-01 17:26:00,tablet,email
-269,107,2026-03-16 17:39:00,tablet,email
-270,108,2026-01-06 00:00:00,desktop,organic
-271,109,2026-01-13 01:00:00,mobile,direct
-272,109,2026-01-21 01:13:00,mobile,direct
-273,110,2026-01-20 02:00:00,tablet,social
-274,110,2026-01-29 02:13:00,tablet,social
-275,110,2026-02-07 02:26:00,tablet,social
-276,111,2026-01-27 03:00:00,desktop,email
-277,111,2026-02-06 03:13:00,desktop,email
-278,111,2026-02-16 03:26:00,desktop,email
-279,111,2026-02-26 03:39:00,desktop,email
-280,112,2026-01-03 04:00:00,mobile,organic
-281,113,2026-01-10 05:00:00,tablet,direct
-282,113,2026-01-22 05:13:00,tablet,direct
-283,114,2026-01-17 06:00:00,desktop,social
-284,114,2026-01-30 06:13:00,desktop,social
-285,114,2026-02-12 06:26:00,desktop,social
-286,115,2026-01-24 07:00:00,mobile,email
-287,115,2026-02-07 07:13:00,mobile,email
-288,115,2026-02-21 07:26:00,mobile,email
-289,115,2026-03-07 07:39:00,mobile,email
-290,116,2026-01-31 08:00:00,tablet,organic
-291,117,2026-01-07 09:00:00,desktop,direct
-292,117,2026-01-14 09:13:00,desktop,direct
-293,118,2026-01-14 10:00:00,mobile,social
-294,118,2026-01-22 10:13:00,mobile,social
-295,118,2026-01-30 10:26:00,mobile,social
-296,119,2026-01-21 11:00:00,tablet,email
-297,119,2026-01-30 11:13:00,tablet,email
-298,119,2026-02-08 11:26:00,tablet,email
-299,119,2026-02-17 11:39:00,tablet,email
-300,120,2026-01-28 12:00:00,desktop,organic
-301,121,2026-01-04 13:00:00,mobile,direct
-302,121,2026-01-15 13:13:00,mobile,direct
-303,122,2026-01-11 14:00:00,tablet,social
-304,122,2026-01-23 14:13:00,tablet,social
-305,122,2026-02-04 14:26:00,tablet,social
-306,123,2026-01-18 15:00:00,desktop,email
-307,123,2026-01-31 15:13:00,desktop,email
-308,123,2026-02-13 15:26:00,desktop,email
-309,123,2026-02-26 15:39:00,desktop,email
-310,124,2026-01-25 16:00:00,mobile,organic
-311,125,2026-01-01 17:00:00,tablet,direct
-312,125,2026-01-16 17:13:00,tablet,direct
-313,126,2026-01-08 00:00:00,desktop,social
-314,126,2026-01-15 00:13:00,desktop,social
-315,126,2026-01-22 00:26:00,desktop,social
-316,127,2026-01-15 01:00:00,mobile,email
-317,127,2026-01-23 01:13:00,mobile,email
-318,127,2026-01-31 01:26:00,mobile,email
-319,127,2026-02-08 01:39:00,mobile,email
-320,128,2026-01-22 02:00:00,tablet,organic
-321,129,2026-01-29 03:00:00,desktop,direct
-322,129,2026-02-08 03:13:00,desktop,direct
-323,130,2026-01-05 04:00:00,mobile,social
-324,130,2026-01-16 04:13:00,mobile,social
-325,130,2026-01-27 04:26:00,mobile,social
-326,131,2026-01-12 05:00:00,tablet,email
-327,131,2026-01-24 05:13:00,tablet,email
-328,131,2026-02-05 05:26:00,tablet,email
-329,131,2026-02-17 05:39:00,tablet,email
-330,132,2026-01-19 06:00:00,desktop,organic
-331,133,2026-01-26 07:00:00,mobile,direct
-332,133,2026-02-09 07:13:00,mobile,direct
-333,134,2026-01-02 08:00:00,tablet,social
-334,134,2026-01-17 08:13:00,tablet,social
-335,134,2026-02-01 08:26:00,tablet,social
-336,135,2026-01-09 09:00:00,desktop,email
-337,135,2026-01-16 09:13:00,desktop,email
-338,135,2026-01-23 09:26:00,desktop,email
-339,135,2026-01-30 09:39:00,desktop,email
-340,136,2026-01-16 10:00:00,mobile,organic
-341,137,2026-01-23 11:00:00,tablet,direct
-342,137,2026-02-01 11:13:00,tablet,direct
-343,138,2026-01-30 12:00:00,desktop,social
-344,138,2026-02-09 12:13:00,desktop,social
-345,138,2026-02-19 12:26:00,desktop,social
-346,139,2026-01-06 13:00:00,mobile,email
-347,139,2026-01-17 13:13:00,mobile,email
-348,139,2026-01-28 13:26:00,mobile,email
-349,139,2026-02-08 13:39:00,mobile,email
-350,140,2026-01-13 14:00:00,tablet,organic
-351,141,2026-01-20 15:00:00,desktop,direct
-352,141,2026-02-02 15:13:00,desktop,direct
-353,142,2026-01-27 16:00:00,mobile,social
-354,142,2026-02-10 16:13:00,mobile,social
-355,142,2026-02-24 16:26:00,mobile,social
-356,143,2026-01-03 17:00:00,tablet,email
-357,143,2026-01-18 17:13:00,tablet,email
-358,143,2026-02-02 17:26:00,tablet,email
-359,143,2026-02-17 17:39:00,tablet,email
-360,144,2026-01-10 00:00:00,desktop,organic
-361,145,2026-01-17 01:00:00,mobile,direct
-362,145,2026-01-25 01:13:00,mobile,direct
-363,146,2026-01-24 02:00:00,tablet,social
-364,146,2026-02-02 02:13:00,tablet,social
-365,146,2026-02-11 02:26:00,tablet,social
-366,147,2026-01-31 03:00:00,desktop,email
-367,147,2026-02-10 03:13:00,desktop,email
-368,147,2026-02-20 03:26:00,desktop,email
-369,147,2026-03-02 03:39:00,desktop,email
-370,148,2026-01-07 04:00:00,mobile,organic
-371,149,2026-01-14 05:00:00,tablet,direct
-372,149,2026-01-26 05:13:00,tablet,direct
-373,150,2026-01-21 06:00:00,desktop,social
-374,150,2026-02-03 06:13:00,desktop,social
-375,150,2026-02-16 06:26:00,desktop,social
-376,151,2026-01-28 07:00:00,mobile,email
-377,151,2026-02-11 07:13:00,mobile,email
-378,151,2026-02-25 07:26:00,mobile,email
-379,151,2026-03-11 07:39:00,mobile,email
-380,152,2026-01-04 08:00:00,tablet,organic
-381,153,2026-01-11 09:00:00,desktop,direct
-382,153,2026-01-18 09:13:00,desktop,direct
-383,154,2026-01-18 10:00:00,mobile,social
-384,154,2026-01-26 10:13:00,mobile,social
-385,154,2026-02-03 10:26:00,mobile,social
-386,155,2026-01-25 11:00:00,tablet,email
-387,155,2026-02-03 11:13:00,tablet,email
-388,155,2026-02-12 11:26:00,tablet,email
-389,155,2026-02-21 11:39:00,tablet,email
-390,156,2026-01-01 12:00:00,desktop,organic
-391,157,2026-01-08 13:00:00,mobile,direct
-392,157,2026-01-19 13:13:00,mobile,direct
-393,158,2026-01-15 14:00:00,tablet,social
-394,158,2026-01-27 14:13:00,tablet,social
-395,158,2026-02-08 14:26:00,tablet,social
-396,159,2026-01-22 15:00:00,desktop,email
-397,159,2026-02-04 15:13:00,desktop,email
-398,159,2026-02-17 15:26:00,desktop,email
-399,159,2026-03-02 15:39:00,desktop,email
-400,160,2026-01-29 16:00:00,mobile,organic
-401,161,2026-01-05 17:00:00,tablet,direct
-402,161,2026-01-20 17:13:00,tablet,direct
-403,162,2026-01-12 00:00:00,desktop,social
-404,162,2026-01-19 00:13:00,desktop,social
-405,162,2026-01-26 00:26:00,desktop,social
-406,163,2026-01-19 01:00:00,mobile,email
-407,163,2026-01-27 01:13:00,mobile,email
-408,163,2026-02-04 01:26:00,mobile,email
-409,163,2026-02-12 01:39:00,mobile,email
-410,164,2026-01-26 02:00:00,tablet,organic
-411,165,2026-01-02 03:00:00,desktop,direct
-412,165,2026-01-12 03:13:00,desktop,direct
-413,166,2026-01-09 04:00:00,mobile,social
-414,166,2026-01-20 04:13:00,mobile,social
-415,166,2026-01-31 04:26:00,mobile,social
-416,167,2026-01-16 05:00:00,tablet,email
-417,167,2026-01-28 05:13:00,tablet,email
-418,167,2026-02-09 05:26:00,tablet,email
-419,167,2026-02-21 05:39:00,tablet,email
-420,168,2026-01-23 06:00:00,desktop,organic
-421,169,2026-01-30 07:00:00,mobile,direct
-422,169,2026-02-13 07:13:00,mobile,direct
-423,170,2026-01-06 08:00:00,tablet,social
-424,170,2026-01-21 08:13:00,tablet,social
-425,170,2026-02-05 08:26:00,tablet,social
-426,171,2026-01-13 09:00:00,desktop,email
-427,171,2026-01-20 09:13:00,desktop,email
-428,171,2026-01-27 09:26:00,desktop,email
-429,171,2026-02-03 09:39:00,desktop,email
-430,172,2026-01-20 10:00:00,mobile,organic
-431,173,2026-01-27 11:00:00,tablet,direct
-432,173,2026-02-05 11:13:00,tablet,direct
-433,174,2026-01-03 12:00:00,desktop,social
-434,174,2026-01-13 12:13:00,desktop,social
-435,174,2026-01-23 12:26:00,desktop,social
-436,175,2026-01-10 13:00:00,mobile,email
-437,175,2026-01-21 13:13:00,mobile,email
-438,175,2026-02-01 13:26:00,mobile,email
-439,175,2026-02-12 13:39:00,mobile,email
-440,176,2026-01-17 14:00:00,tablet,organic
-441,177,2026-01-24 15:00:00,desktop,direct
-442,177,2026-02-06 15:13:00,desktop,direct
-443,178,2026-01-31 16:00:00,mobile,social
-444,178,2026-02-14 16:13:00,mobile,social
-445,178,2026-02-28 16:26:00,mobile,social
-446,179,2026-01-07 17:00:00,tablet,email
-447,179,2026-01-22 17:13:00,tablet,email
-448,179,2026-02-06 17:26:00,tablet,email
-449,179,2026-02-21 17:39:00,tablet,email
-450,180,2026-01-14 00:00:00,desktop,organic
+session_id	user_id	session_start	device_type	traffic_source
+1	1	01.01.2026 1:00	mobile	direct
+2	1	09.01.2026 1:13	mobile	direct
+3	2	08.01.2026 2:00	tablet	social
+4	2	17.01.2026 2:13	tablet	social
+5	2	26.01.2026 2:26	tablet	social
+6	3	15.01.2026 3:00	desktop	email
+7	3	25.01.2026 3:13	desktop	email
+8	3	04.02.2026 3:26	desktop	email
+9	3	14.02.2026 3:39	desktop	email
+10	4	22.01.2026 4:00	mobile	organic
+11	5	29.01.2026 5:00	tablet	direct
+12	5	10.02.2026 5:13	tablet	direct
+13	6	05.01.2026 6:00	desktop	social
+14	6	18.01.2026 6:13	desktop	social
+15	6	31.01.2026 6:26	desktop	social
+16	7	12.01.2026 7:00	mobile	email
+17	7	26.01.2026 7:13	mobile	email
+18	7	09.02.2026 7:26	mobile	email
+19	7	23.02.2026 7:39	mobile	email
+20	8	19.01.2026 8:00	tablet	organic
+21	9	26.01.2026 9:00	desktop	direct
+22	9	02.02.2026 9:13	desktop	direct
+23	10	02.01.2026 10:00	mobile	social
+24	10	10.01.2026 10:13	mobile	social
+25	10	18.01.2026 10:26	mobile	social
+26	11	09.01.2026 11:00	tablet	email
+27	11	18.01.2026 11:13	tablet	email
+28	11	27.01.2026 11:26	tablet	email
+29	11	05.02.2026 11:39	tablet	email
+30	12	16.01.2026 12:00	desktop	organic
+31	13	23.01.2026 13:00	mobile	direct
+32	13	03.02.2026 13:13	mobile	direct
+33	14	30.01.2026 14:00	tablet	social
+34	14	11.02.2026 14:13	tablet	social
+35	14	23.02.2026 14:26	tablet	social
+36	15	06.01.2026 15:00	desktop	email
+37	15	19.01.2026 15:13	desktop	email
+38	15	01.02.2026 15:26	desktop	email
+39	15	14.02.2026 15:39	desktop	email
+40	16	13.01.2026 16:00	mobile	organic
+41	17	20.01.2026 17:00	tablet	direct
+42	17	04.02.2026 17:13	tablet	direct
+43	18	27.01.2026 0:00	desktop	social
+44	18	03.02.2026 0:13	desktop	social
+45	18	10.02.2026 0:26	desktop	social
+46	19	03.01.2026 1:00	mobile	email
+47	19	11.01.2026 1:13	mobile	email
+48	19	19.01.2026 1:26	mobile	email
+49	19	27.01.2026 1:39	mobile	email
+50	20	10.01.2026 2:00	tablet	organic
+51	21	17.01.2026 3:00	desktop	direct
+52	21	27.01.2026 3:13	desktop	direct
+53	22	24.01.2026 4:00	mobile	social
+54	22	04.02.2026 4:13	mobile	social
+55	22	15.02.2026 4:26	mobile	social
+56	23	31.01.2026 5:00	tablet	email
+57	23	12.02.2026 5:13	tablet	email
+58	23	24.02.2026 5:26	tablet	email
+59	23	08.03.2026 5:39	tablet	email
+60	24	07.01.2026 6:00	desktop	organic
+61	25	14.01.2026 7:00	mobile	direct
+62	25	28.01.2026 7:13	mobile	direct
+63	26	21.01.2026 8:00	tablet	social
+64	26	05.02.2026 8:13	tablet	social
+65	26	20.02.2026 8:26	tablet	social
+66	27	28.01.2026 9:00	desktop	email
+67	27	04.02.2026 9:13	desktop	email
+68	27	11.02.2026 9:26	desktop	email
+69	27	18.02.2026 9:39	desktop	email
+70	28	04.01.2026 10:00	mobile	organic
+71	29	11.01.2026 11:00	tablet	direct
+72	29	20.01.2026 11:13	tablet	direct
+73	30	18.01.2026 12:00	desktop	social
+74	30	28.01.2026 12:13	desktop	social
+75	30	07.02.2026 12:26	desktop	social
+76	31	25.01.2026 13:00	mobile	email
+77	31	05.02.2026 13:13	mobile	email
+78	31	16.02.2026 13:26	mobile	email
+79	31	27.02.2026 13:39	mobile	email
+80	32	01.01.2026 14:00	tablet	organic
+81	33	08.01.2026 15:00	desktop	direct
+82	33	21.01.2026 15:13	desktop	direct
+83	34	15.01.2026 16:00	mobile	social
+84	34	29.01.2026 16:13	mobile	social
+85	34	12.02.2026 16:26	mobile	social
+86	35	22.01.2026 17:00	tablet	email
+87	35	06.02.2026 17:13	tablet	email
+88	35	21.02.2026 17:26	tablet	email
+89	35	08.03.2026 17:39	tablet	email
+90	36	29.01.2026 0:00	desktop	organic
+91	37	05.01.2026 1:00	mobile	direct
+92	37	13.01.2026 1:13	mobile	direct
+93	38	12.01.2026 2:00	tablet	social
+94	38	21.01.2026 2:13	tablet	social
+95	38	30.01.2026 2:26	tablet	social
+96	39	19.01.2026 3:00	desktop	email
+97	39	29.01.2026 3:13	desktop	email
+98	39	08.02.2026 3:26	desktop	email
+99	39	18.02.2026 3:39	desktop	email
+100	40	26.01.2026 4:00	mobile	organic
+101	41	02.01.2026 5:00	tablet	direct
+102	41	14.01.2026 5:13	tablet	direct
+103	42	09.01.2026 6:00	desktop	social
+104	42	22.01.2026 6:13	desktop	social
+105	42	04.02.2026 6:26	desktop	social
+106	43	16.01.2026 7:00	mobile	email
+107	43	30.01.2026 7:13	mobile	email
+108	43	13.02.2026 7:26	mobile	email
+109	43	27.02.2026 7:39	mobile	email
+110	44	23.01.2026 8:00	tablet	organic
+111	45	30.01.2026 9:00	desktop	direct
+112	45	06.02.2026 9:13	desktop	direct
+113	46	06.01.2026 10:00	mobile	social
+114	46	14.01.2026 10:13	mobile	social
+115	46	22.01.2026 10:26	mobile	social
+116	47	13.01.2026 11:00	tablet	email
+117	47	22.01.2026 11:13	tablet	email
+118	47	31.01.2026 11:26	tablet	email
+119	47	09.02.2026 11:39	tablet	email
+120	48	20.01.2026 12:00	desktop	organic
+121	49	27.01.2026 13:00	mobile	direct
+122	49	07.02.2026 13:13	mobile	direct
+123	50	03.01.2026 14:00	tablet	social
+124	50	15.01.2026 14:13	tablet	social
+125	50	27.01.2026 14:26	tablet	social
+126	51	10.01.2026 15:00	desktop	email
+127	51	23.01.2026 15:13	desktop	email
+128	51	05.02.2026 15:26	desktop	email
+129	51	18.02.2026 15:39	desktop	email
+130	52	17.01.2026 16:00	mobile	organic
+131	53	24.01.2026 17:00	tablet	direct
+132	53	08.02.2026 17:13	tablet	direct
+133	54	31.01.2026 0:00	desktop	social
+134	54	07.02.2026 0:13	desktop	social
+135	54	14.02.2026 0:26	desktop	social
+136	55	07.01.2026 1:00	mobile	email
+137	55	15.01.2026 1:13	mobile	email
+138	55	23.01.2026 1:26	mobile	email
+139	55	31.01.2026 1:39	mobile	email
+140	56	14.01.2026 2:00	tablet	organic
+141	57	21.01.2026 3:00	desktop	direct
+142	57	31.01.2026 3:13	desktop	direct
+143	58	28.01.2026 4:00	mobile	social
+144	58	08.02.2026 4:13	mobile	social
+145	58	19.02.2026 4:26	mobile	social
+146	59	04.01.2026 5:00	tablet	email
+147	59	16.01.2026 5:13	tablet	email
+148	59	28.01.2026 5:26	tablet	email
+149	59	09.02.2026 5:39	tablet	email
+150	60	11.01.2026 6:00	desktop	organic
+151	61	18.01.2026 7:00	mobile	direct
+152	61	01.02.2026 7:13	mobile	direct
+153	62	25.01.2026 8:00	tablet	social
+154	62	09.02.2026 8:13	tablet	social
+155	62	24.02.2026 8:26	tablet	social
+156	63	01.01.2026 9:00	desktop	email
+157	63	08.01.2026 9:13	desktop	email
+158	63	15.01.2026 9:26	desktop	email
+159	63	22.01.2026 9:39	desktop	email
+160	64	08.01.2026 10:00	mobile	organic
+161	65	15.01.2026 11:00	tablet	direct
+162	65	24.01.2026 11:13	tablet	direct
+163	66	22.01.2026 12:00	desktop	social
+164	66	01.02.2026 12:13	desktop	social
+165	66	11.02.2026 12:26	desktop	social
+166	67	29.01.2026 13:00	mobile	email
+167	67	09.02.2026 13:13	mobile	email
+168	67	20.02.2026 13:26	mobile	email
+169	67	03.03.2026 13:39	mobile	email
+170	68	05.01.2026 14:00	tablet	organic
+171	69	12.01.2026 15:00	desktop	direct
+172	69	25.01.2026 15:13	desktop	direct
+173	70	19.01.2026 16:00	mobile	social
+174	70	02.02.2026 16:13	mobile	social
+175	70	16.02.2026 16:26	mobile	social
+176	71	26.01.2026 17:00	tablet	email
+177	71	10.02.2026 17:13	tablet	email
+178	71	25.02.2026 17:26	tablet	email
+179	71	12.03.2026 17:39	tablet	email
+180	72	02.01.2026 0:00	desktop	organic
+181	73	09.01.2026 1:00	mobile	direct
+182	73	17.01.2026 1:13	mobile	direct
+183	74	16.01.2026 2:00	tablet	social
+184	74	25.01.2026 2:13	tablet	social
+185	74	03.02.2026 2:26	tablet	social
+186	75	23.01.2026 3:00	desktop	email
+187	75	02.02.2026 3:13	desktop	email
+188	75	12.02.2026 3:26	desktop	email
+189	75	22.02.2026 3:39	desktop	email
+190	76	30.01.2026 4:00	mobile	organic
+191	77	06.01.2026 5:00	tablet	direct
+192	77	18.01.2026 5:13	tablet	direct
+193	78	13.01.2026 6:00	desktop	social
+194	78	26.01.2026 6:13	desktop	social
+195	78	08.02.2026 6:26	desktop	social
+196	79	20.01.2026 7:00	mobile	email
+197	79	03.02.2026 7:13	mobile	email
+198	79	17.02.2026 7:26	mobile	email
+199	79	03.03.2026 7:39	mobile	email
+200	80	27.01.2026 8:00	tablet	organic
+201	81	03.01.2026 9:00	desktop	direct
+202	81	10.01.2026 9:13	desktop	direct
+203	82	10.01.2026 10:00	mobile	social
+204	82	18.01.2026 10:13	mobile	social
+205	82	26.01.2026 10:26	mobile	social
+206	83	17.01.2026 11:00	tablet	email
+207	83	26.01.2026 11:13	tablet	email
+208	83	04.02.2026 11:26	tablet	email
+209	83	13.02.2026 11:39	tablet	email
+210	84	24.01.2026 12:00	desktop	organic
+211	85	31.01.2026 13:00	mobile	direct
+212	85	11.02.2026 13:13	mobile	direct
+213	86	07.01.2026 14:00	tablet	social
+214	86	19.01.2026 14:13	tablet	social
+215	86	31.01.2026 14:26	tablet	social
+216	87	14.01.2026 15:00	desktop	email
+217	87	27.01.2026 15:13	desktop	email
+218	87	09.02.2026 15:26	desktop	email
+219	87	22.02.2026 15:39	desktop	email
+220	88	21.01.2026 16:00	mobile	organic
+221	89	28.01.2026 17:00	tablet	direct
+222	89	12.02.2026 17:13	tablet	direct
+223	90	04.01.2026 0:00	desktop	social
+224	90	11.01.2026 0:13	desktop	social
+225	90	18.01.2026 0:26	desktop	social
+226	91	11.01.2026 1:00	mobile	email
+227	91	19.01.2026 1:13	mobile	email
+228	91	27.01.2026 1:26	mobile	email
+229	91	04.02.2026 1:39	mobile	email
+230	92	18.01.2026 2:00	tablet	organic
+231	93	25.01.2026 3:00	desktop	direct
+232	93	04.02.2026 3:13	desktop	direct
+233	94	01.01.2026 4:00	mobile	social
+234	94	12.01.2026 4:13	mobile	social
+235	94	23.01.2026 4:26	mobile	social
+236	95	08.01.2026 5:00	tablet	email
+237	95	20.01.2026 5:13	tablet	email
+238	95	01.02.2026 5:26	tablet	email
+239	95	13.02.2026 5:39	tablet	email
+240	96	15.01.2026 6:00	desktop	organic
+241	97	22.01.2026 7:00	mobile	direct
+242	97	05.02.2026 7:13	mobile	direct
+243	98	29.01.2026 8:00	tablet	social
+244	98	13.02.2026 8:13	tablet	social
+245	98	28.02.2026 8:26	tablet	social
+246	99	05.01.2026 9:00	desktop	email
+247	99	12.01.2026 9:13	desktop	email
+248	99	19.01.2026 9:26	desktop	email
+249	99	26.01.2026 9:39	desktop	email
+250	100	12.01.2026 10:00	mobile	organic
+251	101	19.01.2026 11:00	tablet	direct
+252	101	28.01.2026 11:13	tablet	direct
+253	102	26.01.2026 12:00	desktop	social
+254	102	05.02.2026 12:13	desktop	social
+255	102	15.02.2026 12:26	desktop	social
+256	103	02.01.2026 13:00	mobile	email
+257	103	13.01.2026 13:13	mobile	email
+258	103	24.01.2026 13:26	mobile	email
+259	103	04.02.2026 13:39	mobile	email
+260	104	09.01.2026 14:00	tablet	organic
+261	105	16.01.2026 15:00	desktop	direct
+262	105	29.01.2026 15:13	desktop	direct
+263	106	23.01.2026 16:00	mobile	social
+264	106	06.02.2026 16:13	mobile	social
+265	106	20.02.2026 16:26	mobile	social
+266	107	30.01.2026 17:00	tablet	email
+267	107	14.02.2026 17:13	tablet	email
+268	107	01.03.2026 17:26	tablet	email
+269	107	16.03.2026 17:39	tablet	email
+270	108	06.01.2026 0:00	desktop	organic
+271	109	13.01.2026 1:00	mobile	direct
+272	109	21.01.2026 1:13	mobile	direct
+273	110	20.01.2026 2:00	tablet	social
+274	110	29.01.2026 2:13	tablet	social
+275	110	07.02.2026 2:26	tablet	social
+276	111	27.01.2026 3:00	desktop	email
+277	111	06.02.2026 3:13	desktop	email
+278	111	16.02.2026 3:26	desktop	email
+279	111	26.02.2026 3:39	desktop	email
+280	112	03.01.2026 4:00	mobile	organic
+281	113	10.01.2026 5:00	tablet	direct
+282	113	22.01.2026 5:13	tablet	direct
+283	114	17.01.2026 6:00	desktop	social
+284	114	30.01.2026 6:13	desktop	social
+285	114	12.02.2026 6:26	desktop	social
+286	115	24.01.2026 7:00	mobile	email
+287	115	07.02.2026 7:13	mobile	email
+288	115	21.02.2026 7:26	mobile	email
+289	115	07.03.2026 7:39	mobile	email
+290	116	31.01.2026 8:00	tablet	organic
+291	117	07.01.2026 9:00	desktop	direct
+292	117	14.01.2026 9:13	desktop	direct
+293	118	14.01.2026 10:00	mobile	social
+294	118	22.01.2026 10:13	mobile	social
+295	118	30.01.2026 10:26	mobile	social
+296	119	21.01.2026 11:00	tablet	email
+297	119	30.01.2026 11:13	tablet	email
+298	119	08.02.2026 11:26	tablet	email
+299	119	17.02.2026 11:39	tablet	email
+300	120	28.01.2026 12:00	desktop	organic
+301	121	04.01.2026 13:00	mobile	direct
+302	121	15.01.2026 13:13	mobile	direct
+303	122	11.01.2026 14:00	tablet	social
+304	122	23.01.2026 14:13	tablet	social
+305	122	04.02.2026 14:26	tablet	social
+306	123	18.01.2026 15:00	desktop	email
+307	123	31.01.2026 15:13	desktop	email
+308	123	13.02.2026 15:26	desktop	email
+309	123	26.02.2026 15:39	desktop	email
+310	124	25.01.2026 16:00	mobile	organic
+311	125	01.01.2026 17:00	tablet	direct
+312	125	16.01.2026 17:13	tablet	direct
+313	126	08.01.2026 0:00	desktop	social
+314	126	15.01.2026 0:13	desktop	social
+315	126	22.01.2026 0:26	desktop	social
+316	127	15.01.2026 1:00	mobile	email
+317	127	23.01.2026 1:13	mobile	email
+318	127	31.01.2026 1:26	mobile	email
+319	127	08.02.2026 1:39	mobile	email
+320	128	22.01.2026 2:00	tablet	organic
+321	129	29.01.2026 3:00	desktop	direct
+322	129	08.02.2026 3:13	desktop	direct
+323	130	05.01.2026 4:00	mobile	social
+324	130	16.01.2026 4:13	mobile	social
+325	130	27.01.2026 4:26	mobile	social
+326	131	12.01.2026 5:00	tablet	email
+327	131	24.01.2026 5:13	tablet	email
+328	131	05.02.2026 5:26	tablet	email
+329	131	17.02.2026 5:39	tablet	email
+330	132	19.01.2026 6:00	desktop	organic
+331	133	26.01.2026 7:00	mobile	direct
+332	133	09.02.2026 7:13	mobile	direct
+333	134	02.01.2026 8:00	tablet	social
+334	134	17.01.2026 8:13	tablet	social
+335	134	01.02.2026 8:26	tablet	social
+336	135	09.01.2026 9:00	desktop	email
+337	135	16.01.2026 9:13	desktop	email
+338	135	23.01.2026 9:26	desktop	email
+339	135	30.01.2026 9:39	desktop	email
+340	136	16.01.2026 10:00	mobile	organic
+341	137	23.01.2026 11:00	tablet	direct
+342	137	01.02.2026 11:13	tablet	direct
+343	138	30.01.2026 12:00	desktop	social
+344	138	09.02.2026 12:13	desktop	social
+345	138	19.02.2026 12:26	desktop	social
+346	139	06.01.2026 13:00	mobile	email
+347	139	17.01.2026 13:13	mobile	email
+348	139	28.01.2026 13:26	mobile	email
+349	139	08.02.2026 13:39	mobile	email
+350	140	13.01.2026 14:00	tablet	organic
+351	141	20.01.2026 15:00	desktop	direct
+352	141	02.02.2026 15:13	desktop	direct
+353	142	27.01.2026 16:00	mobile	social
+354	142	10.02.2026 16:13	mobile	social
+355	142	24.02.2026 16:26	mobile	social
+356	143	03.01.2026 17:00	tablet	email
+357	143	18.01.2026 17:13	tablet	email
+358	143	02.02.2026 17:26	tablet	email
+359	143	17.02.2026 17:39	tablet	email
+360	144	10.01.2026 0:00	desktop	organic
+361	145	17.01.2026 1:00	mobile	direct
+362	145	25.01.2026 1:13	mobile	direct
+363	146	24.01.2026 2:00	tablet	social
+364	146	02.02.2026 2:13	tablet	social
+365	146	11.02.2026 2:26	tablet	social
+366	147	31.01.2026 3:00	desktop	email
+367	147	10.02.2026 3:13	desktop	email
+368	147	20.02.2026 3:26	desktop	email
+369	147	02.03.2026 3:39	desktop	email
+370	148	07.01.2026 4:00	mobile	organic
+371	149	14.01.2026 5:00	tablet	direct
+372	149	26.01.2026 5:13	tablet	direct
+373	150	21.01.2026 6:00	desktop	social
+374	150	03.02.2026 6:13	desktop	social
+375	150	16.02.2026 6:26	desktop	social
+376	151	28.01.2026 7:00	mobile	email
+377	151	11.02.2026 7:13	mobile	email
+378	151	25.02.2026 7:26	mobile	email
+379	151	11.03.2026 7:39	mobile	email
+380	152	04.01.2026 8:00	tablet	organic
+381	153	11.01.2026 9:00	desktop	direct
+382	153	18.01.2026 9:13	desktop	direct
+383	154	18.01.2026 10:00	mobile	social
+384	154	26.01.2026 10:13	mobile	social
+385	154	03.02.2026 10:26	mobile	social
+386	155	25.01.2026 11:00	tablet	email
+387	155	03.02.2026 11:13	tablet	email
+388	155	12.02.2026 11:26	tablet	email
+389	155	21.02.2026 11:39	tablet	email
+390	156	01.01.2026 12:00	desktop	organic
+391	157	08.01.2026 13:00	mobile	direct
+392	157	19.01.2026 13:13	mobile	direct
+393	158	15.01.2026 14:00	tablet	social
+394	158	27.01.2026 14:13	tablet	social
+395	158	08.02.2026 14:26	tablet	social
+396	159	22.01.2026 15:00	desktop	email
+397	159	04.02.2026 15:13	desktop	email
+398	159	17.02.2026 15:26	desktop	email
+399	159	02.03.2026 15:39	desktop	email
+400	160	29.01.2026 16:00	mobile	organic
+401	161	05.01.2026 17:00	tablet	direct
+402	161	20.01.2026 17:13	tablet	direct
+403	162	12.01.2026 0:00	desktop	social
+404	162	19.01.2026 0:13	desktop	social
+405	162	26.01.2026 0:26	desktop	social
+406	163	19.01.2026 1:00	mobile	email
+407	163	27.01.2026 1:13	mobile	email
+408	163	04.02.2026 1:26	mobile	email
+409	163	12.02.2026 1:39	mobile	email
+410	164	26.01.2026 2:00	tablet	organic
+411	165	02.01.2026 3:00	desktop	direct
+412	165	12.01.2026 3:13	desktop	direct
+413	166	09.01.2026 4:00	mobile	social
+414	166	20.01.2026 4:13	mobile	social
+415	166	31.01.2026 4:26	mobile	social
+416	167	16.01.2026 5:00	tablet	email
+417	167	28.01.2026 5:13	tablet	email
+418	167	09.02.2026 5:26	tablet	email
+419	167	21.02.2026 5:39	tablet	email
+420	168	23.01.2026 6:00	desktop	organic
+421	169	30.01.2026 7:00	mobile	direct
+422	169	13.02.2026 7:13	mobile	direct
+423	170	06.01.2026 8:00	tablet	social
+424	170	21.01.2026 8:13	tablet	social
+425	170	05.02.2026 8:26	tablet	social
+426	171	13.01.2026 9:00	desktop	email
+427	171	20.01.2026 9:13	desktop	email
+428	171	27.01.2026 9:26	desktop	email
+429	171	03.02.2026 9:39	desktop	email
+430	172	20.01.2026 10:00	mobile	organic
+431	173	27.01.2026 11:00	tablet	direct
+432	173	05.02.2026 11:13	tablet	direct
+433	174	03.01.2026 12:00	desktop	social
+434	174	13.01.2026 12:13	desktop	social
+435	174	23.01.2026 12:26	desktop	social
+436	175	10.01.2026 13:00	mobile	email
+437	175	21.01.2026 13:13	mobile	email
+438	175	01.02.2026 13:26	mobile	email
+439	175	12.02.2026 13:39	mobile	email
+440	176	17.01.2026 14:00	tablet	organic
+441	177	24.01.2026 15:00	desktop	direct
+442	177	06.02.2026 15:13	desktop	direct
+443	178	31.01.2026 16:00	mobile	social
+444	178	14.02.2026 16:13	mobile	social
+445	178	28.02.2026 16:26	mobile	social
+446	179	07.01.2026 17:00	tablet	email
+447	179	22.01.2026 17:13	tablet	email
+448	179	06.02.2026 17:26	tablet	email
+449	179	21.02.2026 17:39	tablet	email
+450	180	14.01.2026 0:00	desktop	organic
